@@ -1,0 +1,13 @@
+\#Ignore IntelliJ project files
+	.idea/
+	.iml
+
+	\#Ignore build/Compiled output
+	out/
+	*.class
+
+	#Ignore Logs
+	*.log
+
+	#Ignore OS Files
+	.DS_Store
